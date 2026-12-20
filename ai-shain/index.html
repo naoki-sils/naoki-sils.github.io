@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI社員 サポート</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1d1d1f; --muted: #6e6e73; --line: #d2d2d7; --bg: #ffffff; --card: #f5f5f7; --accent: #0a66c2; --warn: #b45309; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #f5f5f7; --muted: #a1a1a6; --line: #3a3a3c; --bg: #000000; --card: #1c1c1e; --accent: #4ea1ff; --warn: #f59e0b; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; font-size: 17px; line-height: 1.75; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 18px 64px; }
+  h1 { font-size: 1.6rem; line-height: 1.3; margin: 8px 0 4px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 24px 0 4px; }
+  p, li { margin: 6px 0; }
+  ul, ol { padding-left: 1.3em; }
+  a { color: var(--accent); }
+  .lead { color: var(--muted); margin-top: 0; }
+  nav.toc { background: var(--card); border-radius: 12px; padding: 12px 16px; margin: 20px 0; }
+  nav.toc ol { margin: 0; }
+  .card { background: var(--card); border-radius: 12px; padding: 12px 16px; margin: 12px 0; }
+  .soon { border-left: 4px solid var(--warn); }
+  .tbd { color: var(--warn); font-weight: 600; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid var(--line); padding: 8px; text-align: left; vertical-align: top; }
+  th { background: var(--card); }
+  details { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin: 8px 0; }
+  summary { font-weight: 600; cursor: pointer; }
+  footer { color: var(--muted); font-size: 0.85rem; margin-top: 48px; border-top: 1px solid var(--line); padding-top: 12px; }
+</style>
+</head>
+<body>
+<main>
+<h1>AI社員 サポート</h1>
+<p class="lead">iPhone アプリ「AI社員」の使い方と、困ったときの答えです。</p>
+
+<nav class="toc" aria-label="目次">
+<ol>
+  <li><a href="#about">AI社員とは</a></li>
+  <li><a href="#start">はじめ方</a></li>
+  <li><a href="#credits">クレジットと料金</a></li>
+  <li><a href="#trial">無料トライアル</a></li>
+  <li><a href="#buy">購入・解約・返金</a></li>
+  <li><a href="#soon">今後のアップデートで使えるようになる機能</a></li>
+  <li><a href="#data">データとプライバシー</a></li>
+  <li><a href="#faq">よくある質問（作業が止まったとき・通知）</a></li>
+  <li><a href="#feedback">要望を送る</a></li>
+  <li><a href="#contact">お問い合わせ</a></li>
+</ol>
+</nav>
+
+<h2 id="about">1. AI社員とは</h2>
+<p>あなたが社長になり、AI の社員に仕事を頼むアプリです。「秘書」に依頼すると、秘書が内容に合う部署に振り分け、各部署の部長が作業します。できあがったものは、最後に社長（あなた）が確かめて受け取ります。社長の確認は、いつも人が行います。</p>
+<p>文章、表、ページ（HTML）、PDF など、文字で返せる仕事を頼めます。メールや投稿を外に送ることはしません。</p>
+
+<h2 id="start">2. はじめ方</h2>
+<ol>
+  <li><strong>Apple でサインイン</strong>：最初に Apple でサインインします。</li>
+  <li><strong>会社のプロフィール</strong>：会社名、事業の内容、お客さま、商品と価格の目安、伝え方の決まりなどを入れます。AI 社員はこれを読んで仕事をします。</li>
+  <li><strong>部署と部長</strong>：使う部署を選びます。部署には必ず部長が1人います（名前はあとから付けられます）。</li>
+  <li><strong>秘書に依頼</strong>：「秘書に依頼」から、やってほしいことと<strong>完了条件</strong>（「これができていれば完成」という目印）を書きます。完了条件のない依頼は作れません。秘書が振り分け案を出すので、確かめてから依頼します。1つの部署に直接頼むこともできます。</li>
+  <li><strong>承認・差し戻し</strong>：作業が終わると「社長の確認待ち」になります。成果物を読んで、よければ「依頼全体を承認する」。直してほしいときは、満たしていない完了条件を選び、理由を書いて差し戻します。差し戻した内容は「次からこうします」として社員が覚えます。</li>
+</ol>
+<p>できあがったものは、画面で読むほか、共有・コピー・ファイルとしての保存ができます。表は Excel や CSV でも書き出せます。</p>
+
+<h2 id="credits">3. クレジットと料金</h2>
+<h3>クレジットのしくみ</h3>
+<p>AI 社員が働くと、実際にかかった AI の費用に合わせてクレジットが減ります。短い依頼は少なく、大きな成果物（長いページや表の多い資料など）は多めに減ります。アプリの「その他」で、残りを2つに分けて見られます。</p>
+<ul>
+  <li><strong>今月分</strong>：月額プランに含まれる分です。毎月の更新で新しい分に入れ替わり、使い残しは持ち越しません。</li>
+  <li><strong>追加分</strong>：追加で買った分です。有効期限はなく、月をまたいで持ち越せます。月額プランを解約して「見るだけ」になっている間は使えませんが、残りは消えず、もう一度契約するとそのまま使えます。アカウントを削除すると消えます。</li>
+</ul>
+<p>先に今月分から使い、なくなると追加分を使います。残りが少ないと、大きな依頼は始める前に止まり、追加の購入やプランの変更を案内します。</p>
+
+<h3>プラン（月額）</h3>
+<table>
+  <tr><th>プラン</th><th>料金（月額・税込）</th></tr>
+  <tr><td>ライト</td><td>1,000円</td></tr>
+  <tr><td>ミドル</td><td>2,500円</td></tr>
+  <tr><td>ヘビー</td><td>4,500円</td></tr>
+</table>
+<p>料金は税込です。上のプランほど、毎月使える量が多くなります。ライトを100%とすると、ミドルは400%、ヘビーは800%です。アプリでは、残りを「今月の残り ○%」のように％で表示します。</p>
+
+<h3>追加のクレジット</h3>
+<table>
+  <tr><th>料金</th><th>増える量</th></tr>
+  <tr><td>500円（税込）</td><td>ライトの1か月分の80%</td></tr>
+  <tr><td>1,000円（税込）</td><td>ライトの1か月分の160%</td></tr>
+</table>
+<p>アプリでは「今のプランの+○%分」と、今のプランに対する割合で表示します。何度も買うなら、上のプランに変えるほうがお得です。</p>
+
+<h2 id="trial">4. 無料トライアル</h2>
+<p>はじめての方は、無料トライアルで試せます。無料期間は依頼の数で数えます。</p>
+<ul>
+  <li>App Store の1週間の無料トライアル：依頼3件まで</li>
+  <li>オファーコードの2週間の無料期間：依頼6件まで</li>
+</ul>
+<p>差し戻してやり直す分は数えません。「秘書に聞く」での質問なども依頼の数に入りません（1日の回数に上限があります）。無料トライアルは1つのアカウントで1回です。無料期間が終わると、選んだプランの料金がかかります。続けない場合は、終わる前に解約してください。</p>
+
+<h2 id="buy">5. 購入・解約・返金</h2>
+<ul>
+  <li><strong>購入</strong>：プランも追加のクレジットも、アプリの中から App Store で買います。お支払いは Apple が受け付けます。</li>
+  <li><strong>プランの変更</strong>：上のプランにするとすぐに、下のプランにすると次の更新から変わります（App Store の決まりです）。</li>
+  <li><strong>解約</strong>：iPhone の「設定」で、一番上の自分の名前 ›「サブスクリプション」から解約します。アプリを消しても、アカウントを削除しても、解約にはなりません。</li>
+  <li><strong>解約したあと</strong>：月額が終わると「見るだけ」になり、新しい依頼はできません。90日たつと会社のデータを消します（3日前にお知らせします）。もう一度契約すれば、その前なら続きから使えます。</li>
+  <li><strong>返金</strong>：返金は Apple が受け付けます。<a href="https://reportaproblem.apple.com/">Apple の「問題を報告する」（reportaproblem.apple.com）</a>から申し込んでください。運営者からは返金できません。</li>
+  <li><strong>機種変更</strong>：同じ Apple ID でサインインし、プランの画面の「購入を復元」を押すと、契約が戻ります。会社のデータは、新しい iPhone で同じ Apple ID の iCloud にサインインしてアプリを開くと、iCloud の同期で戻ります。念のため、前の iPhone で「バックアップを書き出す（JSON）」をしておくこともできます。</li>
+</ul>
+
+<h2 id="soon">6. 今後のアップデートで使えるようになる機能</h2>
+<div class="card soon">
+  <p><strong>Gmail での送信</strong>：Gmail での送信は今後のアップデートで使えるようになります。いまは「その他 › Gmail」の行は押せません。</p>
+</div>
+
+<h2 id="data">7. データとプライバシー</h2>
+<ul>
+  <li><strong>iPhone と iCloud にあるもの</strong>：依頼、社員、部署、成果物、添付、表などの会社のデータは、あなたの iPhone と、あなたの iCloud（Apple のサービス）だけに置きます。運営者のサーバーには置かず、運営者は見られません。</li>
+  <li><strong>iCloud の同期</strong>：同じ Apple ID でサインインした iPhone・iPad の間で、会社のデータが iCloud を通して自動でそろいます。あなたの iCloud の容量を使います。端末で iCloud を切っているときは、その端末にだけ置きます。状態は「その他 › iCloud の同期」で見られます。</li>
+  <li><strong>サーバーにあるもの</strong>：サインインと、お金の記録（クレジット、購入、AI を使った回数と費用）だけです。「要望を送る」から送った文も、運営者が読むために残します。</li>
+  <li><strong>AI に送るもの</strong>：依頼を進めるとき、依頼の内容と、そのために必要な会社の情報（プロフィール、社員の仕事内容、会社の資料、添付ファイルの中身）を、運営者のサーバー（中継）を通して AI に送ります。中継は依頼の中身を保存しません。最初に使うときに、アプリで説明して同意をいただきます。</li>
+  <li><strong>AI の提供元</strong>：AI は Anthropic の Claude（ふだんは Claude Haiku、大きな制作だけ Claude Sonnet）を、OpenRouter という AI の中継サービスを通して使っています。送るのは、依頼の文、会社のプロフィール、社員の仕事内容、会社の資料、添付ファイルの中身など、その仕事に必要なものです。運営者は、送った内容をほかの目的に使いません。</li>
+  <li><strong>Web 検索</strong>：調べものの仕事では、OpenRouter の Web 検索（検索エンジンは Exa）を使うため、検索の言葉がそれらのサービスに届きます。</li>
+  <li><strong>バックアップ</strong>：「その他 › バックアップ」の「バックアップを書き出す（JSON）」で、会社のデータを1つのファイルに書き出せます。「バックアップを読み込む」で戻せます。</li>
+  <li><strong>アカウントの削除</strong>：「その他」の「アカウントを削除」で、この iPhone と iCloud の会社のデータと、残りのクレジットが消えます。サーバーのお金の記録は、あなたと結び付かない形で残します。月額の契約は止まらないので、先に解約してください。</li>
+</ul>
+<p>くわしくは<a href="privacy.html">プライバシーポリシー</a>と<a href="terms.html">利用規約</a>をご覧ください。</p>
+
+<h2 id="faq">8. よくある質問（作業が止まったとき・通知）</h2>
+<details open>
+  <summary>作業中にアプリを閉じても大丈夫ですか？</summary>
+  <p>iOS 26 以降では、ホームに戻ったり画面をロックしたりしても作業は続きます。画面の上やロック画面に「AI 社員が作業中」と進み具合が出て、終わると「（社員名）：完了しました。『（依頼の題名）』の確認をお願いします」と通知が来ます。</p>
+  <p>iOS 26 より前では、閉じてから30秒ほどで止まります。そのときは「作業が止まっています」と通知が来て、アプリを開くと続きます。</p>
+</details>
+<details>
+  <summary>上にスワイプしてアプリを終了したら、止まってしまいました</summary>
+  <p>アプリを上にスワイプして終了すると、iPhone の決まりで作業は止まります。開き直すと「中断しました。」と出るので、「再開する」を押してください。続きから進みます。</p>
+</details>
+<details>
+  <summary>「作業が止まっています」と通知が来ました</summary>
+  <p>電池が少ないときなどに、iPhone が途中で作業を止めることがあります。アプリを開くと続きます。止まった依頼は、案件ボードの「止まっている」に並びます。</p>
+</details>
+<details>
+  <summary>完了の通知が来ません／通知に中身が出ません</summary>
+  <ul>
+    <li>iPhone の「設定 › 通知 › AI社員」で「通知を許可」がオンになっているか確かめてください。</li>
+    <li>通知に中身が出ないときは、同じ画面の「プレビューを表示」を「常に」にしてください。</li>
+    <li>集中モード中は、通知があとでまとめて届くことがあります。</li>
+  </ul>
+</details>
+<details>
+  <summary>「今月使える上限に達しました」と出ました</summary>
+  <p>使える量がなくなりました。出てきたボタンから、追加のクレジットを買うか、プランを変えてください。上限そのものについては、下の「お問い合わせ」からサポートIDを添えてご連絡ください。</p>
+</details>
+<details>
+  <summary>「この機能は一時的に止まっています」と出ました</summary>
+  <p>運営者が一時的にその機能を止めています。しばらくしてからもう一度お試しください。</p>
+</details>
+<details>
+  <summary>AI につながらない・失敗しました</summary>
+  <p>通信できるところで、少し待ってから「再開する」を押してください。続くときは、残りのクレジットを確かめてください。</p>
+</details>
+
+<h2 id="feedback">9. 要望を送る</h2>
+<p>ほしい機能や使いにくいところは、アプリの「その他 › 要望を送る」から送れます（1,000文字まで）。サポートIDと、アプリと iOS の版も一緒に届きます。会社のデータは送りません。すべてにはお返事できませんが、必ず読んでいます。</p>
+
+<h2 id="contact">10. お問い合わせ</h2>
+<p>お問い合わせのときは、<strong>サポートID</strong>を添えてください。サポートIDは「その他 › サポート」の「お問い合わせ」と、「その他」のアカウントの欄に出ています。サポートIDがあると、クレジットや購入の状況をすぐに確かめられます。会社のデータやパスワードは送らないでください。</p>
+<div class="card">
+  <p>メール：<a href="mailto:naokisils.dev@gmail.com">naokisils.dev@gmail.com</a></p>
+  <p>お返事の目安：土日祝を除き、3日以内を目安にお返事します。</p>
+  <p>運営者：磯 直希</p>
+</div>
+
+<footer>
+  <p><a href="privacy.html">プライバシーポリシー</a>　<a href="terms.html">利用規約</a>　<a href="tokushoho.html">特定商取引法に基づく表記</a></p>
+  <p>最終更新：<span class="tbd">［公開日を入れる］</span></p>
+</footer>
+</main>
+</body>
+</html>

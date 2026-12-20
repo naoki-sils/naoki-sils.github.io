@@ -1,12 +1,50 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>Progate</title>
-    <link rel="stylesheet" href="stylesheet.css">
-  </head>
-  <body>
-    <h1 class="title">HTML & CSS の開発環境を用意しよう！</h1>
-    <p>自分のPCでWebページを開発する方法を学習しましょう</p>
-  </body>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アプリのサポート</title>
+<style>
+  :root { color-scheme: light dark; --ink: #1d1d1f; --muted: #6e6e73; --line: #d2d2d7; --bg: #ffffff; --card: #f5f5f7; --accent: #0a66c2; --warn: #b45309; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #f5f5f7; --muted: #a1a1a6; --line: #3a3a3c; --bg: #000000; --card: #1c1c1e; --accent: #4ea1ff; --warn: #f59e0b; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; font-size: 17px; line-height: 1.75; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 18px 64px; }
+  h1 { font-size: 1.6rem; line-height: 1.3; margin: 8px 0 4px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 24px 0 4px; }
+  p, li { margin: 6px 0; }
+  ul, ol { padding-left: 1.3em; }
+  a { color: var(--accent); }
+  .lead { color: var(--muted); margin-top: 0; }
+  nav.toc { background: var(--card); border-radius: 12px; padding: 12px 16px; margin: 20px 0; }
+  nav.toc ol { margin: 0; }
+  .card { background: var(--card); border-radius: 12px; padding: 12px 16px; margin: 12px 0; }
+  .soon { border-left: 4px solid var(--warn); }
+  .tbd { color: var(--warn); font-weight: 600; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid var(--line); padding: 8px; text-align: left; vertical-align: top; }
+  th { background: var(--card); }
+  details { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin: 8px 0; }
+  summary { font-weight: 600; cursor: pointer; }
+  footer { color: var(--muted); font-size: 0.85rem; margin-top: 48px; border-top: 1px solid var(--line); padding-top: 12px; }
+</style>
+</head>
+<body>
+<main>
+<h1>アプリのサポート</h1>
+<p class="lead">個人で作っている iPhone アプリのサポート、プライバシーポリシー、利用規約のページです。</p>
+
+<h2>アプリ</h2>
+<div class="card">
+  <p><strong><a href="ai-shain/">AI社員</a></strong>：秘書に頼むと、AI の社員が部署ごとに仕事を進める iPhone アプリ。</p>
+  <p><a href="ai-shain/privacy.html">プライバシーポリシー</a>　<a href="ai-shain/terms.html">利用規約</a>　<a href="ai-shain/tokushoho.html">特定商取引法に基づく表記</a></p>
+</div>
+<!-- 新しいアプリを足すときは、同じ形の card をここに足す（例：<a href="japan-without-panic/">Japan Without Panic</a>）。 -->
+
+<h2>お問い合わせ</h2>
+<p>メール：<a href="mailto:naokisils.dev@gmail.com">naokisils.dev@gmail.com</a>（アプリの名前を書き添えてください）</p>
+<p>運営者：磯 直希</p>
+</main>
+</body>
 </html>
